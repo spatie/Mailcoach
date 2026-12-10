@@ -1,3 +1,7 @@
+@push('endHead')
+    <meta name="robots" content="noindex">
+@endpush
+
 <x-mailcoach::layout :title="__mc('Login')" hide-footer hide-nav>
     <div class="flex flex-col gap-6 justify-center mt-12">
         <div class="w-20 mx-auto">
